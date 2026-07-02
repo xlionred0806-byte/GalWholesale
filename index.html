@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="קטלוג סיטונאי לתכשיטי כסף 925 ויודאיקה לחנויות בישראל — גל תכשיטים סיטונאות">
+  <title>גל תכשיטים סיטונאות | כסף 925 ויודאיקה לחנויות</title>
+  <link rel="icon" href="assets/gal-jewelry-logo-cropped.png" type="image/png">
+  <link rel="stylesheet" href="styles.css?v=24">
+</head>
+<body>
+  <a class="skip-link" href="#main">דלגו לתוכן</a>
+
+  <div class="announcement">
+    <div class="announcement-messages"><span>ללקוחות עסקיים בלבד</span><span class="announcement-dot"></span><span>מחירים סיטונאיים לאחר אישור חשבון עסקי</span><span class="announcement-dot"></span><span>הזמנה ללא תשלום באתר</span></div>
+    <div class="top-auth" id="guest-auth"><button data-action="open-login">התחברות</button><button data-action="open-join">הרשמה לעסקים</button></div>
+    <div class="top-auth" id="user-auth" hidden><button class="top-account-link" data-action="open-account"><span id="top-customer-name"></span><span id="top-customer-status"></span></button><button data-action="request-logout">התנתקות</button></div>
+  </div>
+
+  <header class="site-header" id="top">
+    <button class="icon-button menu-toggle" aria-label="פתיחת תפריט" aria-expanded="false" data-action="menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+
+    <nav class="main-nav" aria-label="ניווט ראשי">
+      <a href="#top">בית</a>
+      <a href="#catalog">קטלוג</a>
+      <a href="#new">קטגוריות</a>
+      <button data-action="open-join">בקשת גישה</button>
+      <a href="#contact">צור קשר</a>
+    </nav>
+
+    <a class="brand" href="#top" aria-label="גל תכשיטים — דף הבית">
+      <img src="assets/gal-jewelry-wordmark.png" alt="גל תכשיטים" onerror="this.onerror=null;this.classList.add('image-fallback');this.src='assets/image-fallback.svg'">
+    </a>
+
+    <div class="header-actions">
+      <button class="icon-button search-trigger" aria-label="חיפוש" data-action="focus-search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+      </button>
+      <button class="account-button" id="account-button" data-action="open-login" aria-label="התחברות או בקשת גישה">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 21c.8-4.2 3.1-6.3 7-6.3s6.2 2.1 7 6.3"/></svg>
+        <span class="account-label" id="account-label">התחברות / גישה</span>
+      </button>
+      <button class="order-button" data-action="open-cart" aria-label="פתיחת ההזמנה">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 13H7L6 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
+        <span class="cart-count" aria-live="polite">0</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-nav" aria-hidden="true">
+    <a href="#top">בית</a>
+    <a href="#catalog">קטלוג</a>
+    <a href="#new">קטגוריות</a>
+    <button data-action="open-join">בקשת גישה סיטונאית</button>
+    <a href="#contact">צור קשר</a>
+  </div>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">GAL JEWELRY · WHOLESALE FOR STORES</p>
+        <h1>יבוא ושיווק תכשיטי כסף ויודאיקה לחנויות</h1>
+        <p class="hero-lead">קטלוג סיטונאי מקצועי לחנויות תכשיטים — דגמי כסף 925, יודאיקה, שרשראות, טבעות וצמידים</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#catalog">צפה בקטלוג</a>
+          <button class="button button-premium-outline" data-action="open-join">בקשת גישה לחנויות</button>
+        </div>
+        <div class="hero-meta">
+          <div><strong>יבוא ושיווק בישראל</strong><span>מבחר ממוקד לחנויות תכשיטים ויודאיקה</span></div>
+          <div><strong>קטלוג עסקי סגור</strong><span>מחירים והזמנות ללקוחות מאושרים בלבד</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-frame">
+          <img src="assets/tree-of-life-necklace.png" alt="שרשראות עץ החיים מכסף 925" onerror="this.onerror=null;this.classList.add('image-fallback');this.src='assets/image-fallback.svg'">
+        </div>
+        <div class="hero-detail-card" aria-hidden="true">
+          <img src="assets/lion-ring-new.png" alt="">
+          <span>925 SILVER · JUDAICA</span>
+        </div>
+        <div class="hero-caption">
+          <span>לקטלוג החנויות</span>
+          <p>דגמים מסחריים.<br>שירות אישי.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits" aria-label="יתרונות">
+      <div><span>01</span><p><strong>יבואן תכשיטי כסף ויודאיקה</strong> התמחות בדגמים לחנויות</p></div>
+      <div><span>02</span><p><strong>הזמנות סיטונאיות לחנויות</strong> תהליך מרוכז וברור</p></div>
+      <div><span>03</span><p><strong>שירות אישי ומהיר</strong> מענה אנושי מול נציג</p></div>
+      <div><span>04</span><p><strong>קטלוג מתעדכן</strong> מלאי ודגמים חדשים</p></div>
+      <div><span>05</span><p><strong>שליחת הזמנה בוואטסאפ</strong> רשימה מסודרת בלחיצה</p></div>
+    </section>
+
+    <section class="section categories" id="new">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">SHOP BY CATEGORY</p>
+          <h2>קטגוריות לסיטונאים</h2>
+        </div>
+        <a href="#catalog">לכל הקטלוג <span>←</span></a>
+      </div>
+      <div class="category-grid">
+        <a class="category-card" href="#catalog" data-filter-link="טבעות">
+          <img src="assets/hoshen-ring.avif" alt="טבעת חושן עם ברכות" onerror="this.onerror=null;this.classList.add('image-fallback');this.src='assets/image-fallback.svg'">
+          <div><h3>טבעות</h3><p>לצפייה בקטגוריה ←</p></div>
+        </a>
+        <a class="category-card" href="#catalog" data-filter-link="שרשראות">
+          <img src="assets/star-chai-israel-necklace.webp" alt="שרשרת מגן דוד, חי ומפת ישראל" onerror="this.onerror=null;this.classList.add('image-fallback');this.src='assets/image-fallback.svg'">
+          <div><h3>שרשראות</h3><p>לצפייה בקטגוריה ←</p></div>
+        </a>
+        <a class="category-card" href="#catalog" data-filter-link="צמידים">
+          <img src="assets/am-yisrael-chai-bracelet.avif" alt="צמיד עם ישראל חי" onerror="this.onerror=null;this.classList.add('image-fallback');this.src='assets/image-fallback.svg'">
+          <div><h3>צמידים</h3><p>לצפייה בקטגוריה ←</p></div>
+        </a>
+        <a class="category-card" href="#catalog" data-filter-link="תליונים">
+          <img src="assets/shema-star-pendant.jpg" alt="תליון מגן דוד עם שמע ישראל" onerror="this.onerror=null;this.classList.add('image-fallback');this.src='assets/image-fallback.svg'">
+          <div><h3>תליונים</h3><p>לצפייה בקטגוריה ←</p></div>
+        </a>
+        <a class="category-card" href="#catalog" data-filter-link="עגילים">
+          <img src="assets/hoshen-ani-ledodi-earring.webp" alt="עגיל חושן אני לדודי" onerror="this.onerror=null;this.classList.add('image-fallback');this.src='assets/image-fallback.svg'">
+          <div><h3>עגילים</h3><p>לצפייה בקטגוריה ←</p></div>
+        </a>
+        <a class="category-card" href="#catalog" data-filter-link="ציפוי זהב">
+          <img src="assets/chai-necklace.webp" alt="שרשרת חי מכסף 925 בציפוי זהב" onerror="this.onerror=null;this.classList.add('image-fallback');this.src='assets/image-fallback.svg'">
+          <div><h3>ציפויים</h3><p>צמידים, שרשראות ותליונים מצופים ←</p></div>
+        </a>
+        <a class="category-card" href="#catalog" data-filter-link="כסף בשילוב זהב">
+          <img src="assets/lion-ring-new.png" alt="טבעת כסף 925 בשילוב זהב 9 קראט" onerror="this.onerror=null;this.classList.add('image-fallback');this.src='assets/image-fallback.svg'">
+          <div><h3>כסף בשילוב זהב</h3><p>לצפייה בקולקציה ←</p></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="wholesale-story" id="wholesale">
+      <div class="story-mark" aria-hidden="true">G</div>
+      <div class="story-copy">
+        <p class="eyebrow">איך זה עובד · ללקוחות עסקיים בלבד</p>
+        <h2>האתר מיועד<br>ללקוחות עסקיים בלבד.</h2>
+        <p>חנויות, בוטיקים ומשווקים יכולים לעיין בקטלוג, לבחור דגמים ולרכז הזמנה. מחירים סיטונאיים נמסרים רק לאחר בדיקת פרטי העסק ואישור גישה.</p>
+        <button class="button button-light" data-action="open-join">בקשת גישה סיטונאית</button>
+      </div>
+      <div class="story-points">
+        <article><span>01</span><h3>שולחים בקשת גישה</h3><p>משאירים פרטי עסק ופרטי קשר.</p></article>
+        <article><span>02</span><h3>מאשרים חנויות ועסקים</h3><p>הגישה מיועדת ללקוחות סיטונאיים בלבד.</p></article>
+        <article><span>03</span><h3>בוחרים מוצרים וכמויות</h3><p>מחפשים לפי קטגוריה, שם או מק״ט.</p></article>
+        <article><span>04</span><h3>שולחים הזמנה לאישור</h3><p>נציג מאשר מלאי, מחיר ואספקה.</p></article>
+      </div>
+    </section>
+
+    <section class="section catalog-section" id="catalog">
+      <div class="section-heading catalog-heading">
+        <div>
+          <p class="eyebrow">WHOLESALE CATALOG</p>
+          <h2>הקטלוג הסיטונאי</h2>
+        </div>
+        <div class="approval-note">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+          <span>מחיר מוצג ללקוחות מאושרים בלבד</span>
+        </div>
+      </div>
+
+      <div class="catalog-toolbar">
+        <div class="filter-tabs" role="group" aria-label="סינון לפי קטגוריה">
+          <button class="active" data-filter="הכל">הכל</button>
+          <button data-filter="טבעות">טבעות</button>
+          <button data-filter="שרשראות">שרשראות</button>
+          <button data-filter="צמידים">צמידים</button>
+          <button data-filter="תליונים">תליונים</button>
+          <button data-filter="עגילים">עגילים</button>
+          <div class="filter-dropdown-category" data-dropdown-category="coatings">
+            <button class="filter-dropdown-toggle" type="button" data-dropdown-toggle="coatings" aria-expanded="false" aria-controls="coating-subfilters">ציפויים <span class="dropdown-arrow" aria-hidden="true">⌄</span></button>
+            <div class="category-dropdown-menu" id="coating-subfilters" data-dropdown-menu="coatings" aria-hidden="true">
+              <button data-filter="ציפוי זהב">ציפוי זהב</button>
+              <button data-filter="תליונים בציפוי">תליונים בציפוי</button>
+              <button data-filter="צמידים בציפוי">צמידים בציפוי</button>
+              <button data-filter="שרשראות בציפוי">שרשראות בציפוי</button>
+            </div>
+          </div>
+          <button data-filter="כסף בשילוב זהב">כסף בשילוב זהב</button>
+        </div>
+        <div class="catalog-tools">
+          <label class="catalog-search">
+            <span class="sr-only">חיפוש בקטלוג</span>
+            <input id="catalog-search" type="search" placeholder="חיפוש לפי שם או מק״ט">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+          </label>
+          <div class="catalog-selects">
+            <label>מלאי<select id="stock-filter"><option value="הכל">כל המצבים</option><option value="במלאי">במלאי</option><option value="מלאי נמוך">מלאי נמוך</option><option value="בקרוב">בקרוב</option><option value="אזל מהמלאי">אזל מהמלאי</option></select></label>
+            <label>חומר<select id="material-filter"><option value="הכל">כל החומרים</option><option value="כסף 925">כסף 925</option><option value="זהב 9 קראט">זהב 9 קראט</option><option value="ציפוי זהב">ציפוי זהב</option><option value="אבני זירקון">אבני זירקון</option></select></label>
+          </div>
+        </div>
+      </div>
+
+      <div class="catalog-status">
+        <span id="catalog-result-count" aria-live="polite">0 מוצרים</span>
+        <button type="button" data-action="clear-filters">ניקוי כל הסינון</button>
+      </div>
+
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      <p class="demo-disclaimer">האתר מיועד ללקוחות עסקיים וסיטונאיים בלבד. המחירים מוצגים לאחר אישור חשבון.</p>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-image">
+        <img src="assets/lion-ring-new.png" alt="טבעת אריה מכסף 925 וזהב 9 קראט" onerror="this.onerror=null;this.classList.add('image-fallback');this.src='assets/image-fallback.svg'">
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">ABOUT GAL JEWELRY</p>
+        <h2>הניסיון שמאחורי<br>כל מגש תכשיטים.</h2>
+        <p>גל תכשיטים סיטונאות הוא יבואן תכשיטי כסף 925 ויודאיקה לחנויות בישראל. הקטלוג כולל טבעות, שרשראות, תליונים, עגילים, מגני דוד, חמסות, חי ושמע ישראל—עם שירות אישי ותהליך הזמנה יעיל לעסקים.</p>
+        <div class="about-signature">גל תכשיטים</div>
+      </div>
+    </section>
+
+    <section class="section why-section" id="why-us">
+      <div class="section-heading">
+        <div><p class="eyebrow">WHY WORK WITH US</p><h2>למה לעבוד איתנו?</h2></div>
+      </div>
+      <div class="why-grid">
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v12H4zM8 7V4h8v3M4 11h16"/></svg><h3>יבוא ישיר</h3><p>אספקה סיטונאית ממוקדת לחנויות.</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="m9 12 2 2 4-5"/></svg><h3>ניסיון בתחום</h3><p>היכרות עם צורכי חנויות תכשיטים.</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.2 4.5 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L4.8 8.2l5-.7Z"/></svg><h3>מבחר יודאיקה</h3><p>מגן דוד, חמסה, חי ושמע ישראל.</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM8 10h8M8 14h5"/></svg><h3>מחירים לחנויות</h3><p>מחירון לאחר אישור חשבון עסקי.</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13v-2a7 7 0 0 1 14 0v2M5 13H3v5h4v-5H5Zm14 0h2v5h-4v-5h2Z"/></svg><h3>שירות אישי</h3><p>מענה אנושי למלאי, מחיר ומשלוח.</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a7 7 0 1 0 1 8M18 4v4h-4"/></svg><h3>הזמנות חוזרות</h3><p>הסל נשמר להרכבת הזמנה בקצב שלכם.</p></article>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="faq">
+      <div class="section-heading">
+        <div><p class="eyebrow">WHOLESALE FAQ</p><h2>שאלות נפוצות</h2></div>
+      </div>
+      <div class="faq-list">
+        <details><summary>האם האתר מיועד ללקוחות פרטיים?</summary><p>לא. האתר והמחירים מיועדים לחנויות, בוטיקים, חנויות יודאיקה ומשווקים עסקיים בלבד.</p></details>
+        <details><summary>איך מקבלים מחירון?</summary><p>שולחים בקשת גישה סיטונאית. לאחר אימות העסק נציג חוזר עם תנאי הסחר והמחירון.</p></details>
+        <details><summary>האם כל המוצרים כסף 925?</summary><p>החומר המדויק מופיע בכל כרטיס מוצר. רוב הקטלוג מבוסס כסף 925, ולעיתים משולבים זהב 9 קראט, ציפויים ואבנים.</p></details>
+        <details><summary>איך מבצעים הזמנה?</summary><p>בוחרים מוצרים וכמויות, פותחים את סל ההזמנה ושולחים דרך האתר או ב־WhatsApp לאישור סופי.</p></details>
+        <details><summary>האם יש משלוחים לכל הארץ?</summary><p>כן. אפשרויות המשלוח, העלות והמועד מאושרים מול נציג לפי ההזמנה והיעד.</p></details>
+        <details><summary>האם אפשר להזמין דרך וואטסאפ?</summary><p>כן. סל ההזמנה הופך אוטומטית להודעה מסודרת הכוללת שמות מוצרים, מק״טים וכמויות.</p></details>
+        <details><summary>האם אפשר לראות מוצרים לפני הזמנה?</summary><p>ניתן לתאם עם נציג בהתאם למיקום, לזמינות ולסוג העסק.</p></details>
+      </div>
+    </section>
+
+    <section class="contact-cta" id="contact">
+      <p class="eyebrow">READY TO START?</p>
+      <h2>בואו נבנה את ההזמנה<br>הבאה שלכם.</h2>
+      <div>
+        <button class="button button-cream" data-action="open-join">בקשת גישה לסיטונאים</button>
+        <a class="button button-outline" href="#catalog">כניסה לקטלוג</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">
+      <img src="assets/gal-jewelry-logo-cropped.png" alt="גל תכשיטים" onerror="this.onerror=null;this.classList.add('image-fallback');this.src='assets/image-fallback.svg'">
+      <h2>גל תכשיטים</h2>
+      <p>יבואן תכשיטי כסף 925 ויודאיקה לחנויות, בוטיקים ומשווקים בישראל.</p>
+      <p><strong>האתר מיועד ללקוחות עסקיים וסיטונאיים בלבד.</strong></p>
+    </div>
+    <div>
+      <h3>קטלוג</h3>
+      <a href="#catalog">כל הפריטים</a>
+      <a href="#catalog" data-filter-link="טבעות">טבעות</a>
+      <a href="#catalog" data-filter-link="שרשראות">שרשראות</a>
+      <a href="#catalog" data-filter-link="צמידים">צמידים</a>
+      <a href="#catalog" data-filter-link="תליונים">תליונים</a>
+      <a href="#catalog" data-filter-link="עגילים">עגילים</a>
+      <a href="#catalog" data-filter-link="ציפוי זהב">ציפויים</a>
+      <a href="#catalog" data-filter-link="כסף בשילוב זהב">כסף בשילוב זהב</a>
+    </div>
+    <div>
+      <h3>ללקוחות עסקיים</h3>
+      <button data-action="open-join">בקשת גישה לסיטונאים</button>
+      <button data-action="open-cart">רשימת ההזמנה שלי</button>
+      <a href="#wholesale">איך מזמינים?</a>
+    </div>
+    <div>
+      <h3>מידע</h3>
+      <a href="#about">אודות</a>
+      <a href="tel:0534270086">053-427-0086</a>
+      <a href="https://wa.me/972534270086">WhatsApp</a>
+      <a class="footer-contact-line" href="mailto:xlionred0806@gmail.com"><strong>אימייל:</strong> xlionred0806@gmail.com</a>
+      <span class="footer-contact-line">משלוחים לכל הארץ</span>
+      <a href="#catalog">קטלוג</a>
+      <button data-action="open-join">בקשת גישה</button>
+      <a href="#faq">תנאי הזמנה</a>
+      <button data-action="whatsapp-contact">צור קשר</button>
+      <a href="#">מדיניות פרטיות</a>
+      <a href="#">תנאי שימוש</a>
+      <a href="admin.html">כניסת מנהל</a>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 גל תכשיטים. כל הזכויות שמורות.</span>
+      <span>קטלוג והזמנות ללקוחות עסקיים בלבד</span>
+    </div>
+  </footer>
+
+  <div class="page-overlay" data-action="close-all"></div>
+
+  <aside class="cart-drawer" aria-label="ההזמנה שלי" aria-hidden="true">
+    <div class="drawer-header">
+      <div><p class="eyebrow">ORDER REQUEST</p><h2>ההזמנה שלי</h2></div>
+      <button class="icon-button" aria-label="סגירת ההזמנה" data-action="close-all">×</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-empty" id="cart-empty">
+      <span>0</span>
+      <h3>ההזמנה שלך ריקה</h3>
+      <p>הוסיפו פריטים מהקטלוג ונרכז אותם כאן.</p>
+    </div>
+    <div class="cart-footer">
+      <div><span>סה״כ פריטים</span><strong id="cart-total">0 יח׳</strong></div>
+      <div id="cart-money-row" hidden><span>סה״כ הזמנה</span><strong id="cart-money-total">₪0</strong></div>
+      <p id="cart-access-note">המלאי, כמות המינימום והמחיר הסיטונאי יאושרו על ידי נציג.</p>
+      <div class="cart-footer-actions">
+        <button class="button button-dark button-full" data-action="prepare-order">שליחת הזמנה</button>
+        <button class="clear-order-button" data-action="clear-cart">נקה את כל ההזמנה</button>
+      </div>
+    </div>
+  </aside>
+
+  <section class="modal product-modal" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="product-modal-name" aria-hidden="true">
+    <button class="modal-close" aria-label="סגירת פרטי המוצר" data-action="close-all">×</button>
+    <div class="product-modal-layout">
+      <div class="product-modal-image-wrap">
+        <img id="product-modal-image" src="assets/image-fallback.svg" alt="תמונת מוצר" onerror="this.onerror=null;this.classList.add('image-fallback');this.src='assets/image-fallback.svg'">
+        <div class="product-gallery-thumbs" id="product-gallery-thumbs" aria-label="גלריית תמונות המוצר"></div>
+      </div>
+      <div class="product-modal-content">
+        <p class="eyebrow">פרטי מוצר והזמנה</p>
+        <h2 id="product-modal-name"></h2>
+        <dl class="product-detail-list">
+          <div><dt>מק״ט</dt><dd id="product-modal-sku"></dd></div>
+          <div><dt>חומר</dt><dd id="product-modal-material"></dd></div>
+          <div><dt>קטגוריה</dt><dd id="product-modal-category"></dd></div>
+          <div><dt>מלאי</dt><dd id="product-modal-stock"></dd></div>
+          <div><dt>מינימום להזמנה</dt><dd id="product-modal-minimum"></dd></div>
+        </dl>
+        <div class="product-modal-variants" id="product-modal-variants" hidden>
+          <span class="variant-label">בחירת צבע ואבן</span>
+          <div class="product-variant-options" id="product-modal-variant-options" role="group" aria-label="בחירת צבע ואבן"></div>
+        </div>
+        <div class="product-modal-price" id="product-modal-price"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span id="product-modal-price-text">מחיר סיטונאי זמין לאחר אישור חשבון עסקי</span><button id="product-modal-access" type="button" data-action="open-join">בקשת גישה לסיטונאים</button></div>
+        <div class="product-modal-order">
+          <span class="quantity-label">כמות להזמנה</span>
+          <div class="modal-quantity-selector" aria-label="בחירת כמות">
+            <button type="button" data-modal-qty="1" aria-label="הגדלת הכמות">+</button>
+            <output id="product-modal-quantity" aria-live="polite">1</output>
+            <button type="button" data-modal-qty="-1" aria-label="הקטנת הכמות">−</button>
+          </div>
+        </div>
+        <div class="product-business-info">
+          <p><strong>משלוח:</strong> לכל הארץ בתיאום ולאחר אישור ההזמנה.</p>
+          <p><strong>תשלום:</strong> תנאי התשלום נמסרים ללקוחות עסקיים מאושרים.</p>
+        </div>
+        <div class="product-modal-actions">
+          <button class="button button-dark" data-action="add-modal-product">הוסף להזמנה</button>
+          <button class="button product-inquiry-button" data-action="product-modal-whatsapp">שאל בוואטסאפ</button>
+          <button class="button product-modal-close-button" data-action="close-all">סגור</button>
+        </div>
+        <div class="related-products"><span>מוצרים קשורים</span><div id="related-products-list"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="modal confirm-modal" id="confirm-modal" role="alertdialog" aria-modal="true" aria-labelledby="confirm-title" aria-describedby="confirm-message" aria-hidden="true">
+    <p class="eyebrow">אישור פעולה</p>
+    <h2 id="confirm-title">רק לוודא</h2>
+    <p id="confirm-message"></p>
+    <div class="confirm-actions">
+      <button class="button button-dark" type="button" data-action="confirm-accept">אישור</button>
+      <button class="button" type="button" data-action="confirm-cancel">ביטול</button>
+    </div>
+  </section>
+
+  <section class="modal login-modal" id="login-modal" role="dialog" aria-modal="true" aria-labelledby="login-title" aria-hidden="true">
+    <button class="modal-close" aria-label="סגירה" data-action="close-all">×</button>
+    <p class="eyebrow">BUSINESS LOGIN</p>
+    <h2 id="login-title">התחברות ללקוחות עסקיים</h2>
+    <p>התחברו כדי לצפות במחירים סיטונאיים ולשלוח הזמנה.</p>
+    <form id="login-form">
+      <label>אימייל<input name="email" type="email" autocomplete="email" required></label>
+      <label>סיסמה<input name="password" type="password" autocomplete="current-password" required></label>
+      <p class="access-submit-status" id="login-status" role="status" aria-live="polite" hidden></p>
+      <button class="button button-dark button-full" type="submit">התחברות</button>
+      <button class="modal-switch" type="button" data-action="open-join">עדיין אין חשבון? בקשת גישה סיטונאית</button>
+    </form>
+  </section>
+
+  <section class="modal account-modal" id="account-modal" role="dialog" aria-modal="true" aria-labelledby="account-title" aria-hidden="true">
+    <button class="modal-close" aria-label="סגירה" data-action="close-all">×</button>
+    <p class="eyebrow">MY BUSINESS ACCOUNT</p>
+    <h2 id="account-title">החשבון העסקי שלי</h2>
+    <div class="account-status-card">
+      <span>סטטוס החשבון</span>
+      <strong id="account-status"></strong>
+      <p id="account-status-message"></p>
+    </div>
+    <dl class="account-details">
+      <div><dt>שם העסק</dt><dd id="account-business"></dd></div>
+      <div><dt>איש קשר</dt><dd id="account-contact"></dd></div>
+      <div><dt>טלפון</dt><dd id="account-phone"></dd></div>
+      <div><dt>אימייל</dt><dd id="account-email"></dd></div>
+      <div><dt>עיר</dt><dd id="account-city"></dd></div>
+      <div><dt>ח.פ / עוסק מורשה</dt><dd id="account-business-number"></dd></div>
+    </dl>
+    <p class="account-remember-note">החשבון נשמר במכשיר הזה, כך שבחזרה הבאה לאתר תישארו מחוברים.</p>
+    <div class="account-actions">
+      <button class="button button-dark" type="button" data-action="close-all">חזרה לקטלוג</button>
+      <button class="button account-logout-button" type="button" data-action="request-logout">התנתקות מהחשבון</button>
+    </div>
+  </section>
+
+  <section class="modal" id="join-modal" role="dialog" aria-modal="true" aria-labelledby="join-title" aria-hidden="true">
+    <button class="modal-close" aria-label="סגירה" data-action="close-all">×</button>
+    <p class="eyebrow">WHOLESALE ACCESS</p>
+    <h2 id="join-title">הרשמה ללקוחות עסקיים</h2>
+    <p>לאחר בדיקת פרטי העסק ואישור החשבון תיפתח הגישה למחירים ולהזמנות.</p>
+    <form id="join-form" name="wholesale-access" method="POST" action="/" data-netlify="true" netlify-honeypot="access-bot-field">
+      <input type="hidden" name="form-name" value="wholesale-access">
+      <p class="netlify-honeypot" aria-hidden="true"><label>אין למלא שדה זה<input name="access-bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <div class="form-row">
+        <label>שם עסק / שם חנות<input name="business" required></label>
+        <label>שם איש קשר<input name="contact" required></label>
+      </div>
+      <div class="form-row">
+        <label>טלפון<input name="phone" type="tel" required></label>
+        <label>אימייל<input name="email" type="email" required></label>
+      </div>
+      <div class="form-row">
+        <label>עיר<input name="city" required></label>
+        <label>ח.פ / עוסק מורשה<input name="business_number" inputmode="numeric" required></label>
+      </div>
+      <label>סיסמה<input id="register-password" type="password" minlength="6" autocomplete="new-password" required></label>
+      <label>הערות<textarea name="notes" rows="3" placeholder="ספרו לנו בקצרה על העסק"></textarea></label>
+      <p class="access-submit-status" id="access-submit-status" role="status" aria-live="polite" hidden></p>
+      <button class="button button-dark button-full" type="submit">הרשמה ושליחת בקשת גישה</button>
+    </form>
+  </section>
+
+  <section class="modal order-modal" id="order-modal" role="dialog" aria-modal="true" aria-labelledby="order-title" aria-hidden="true">
+    <button class="modal-close" aria-label="סגירה" data-action="close-all">×</button>
+    <p class="eyebrow">FINAL STEP</p>
+    <h2 id="order-title">בדיקת פרטי ההזמנה</h2>
+    <p>לא מתבצע חיוב. לאחר השליחה נציג יחזור לאישור מלאי, מחיר ואספקה.</p>
+    <div class="order-summary" id="order-summary"></div>
+    <form id="order-form" name="wholesale-order" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="wholesale-order">
+      <input type="hidden" name="subject" data-remove-prefix value="הזמנה סיטונאית חדשה — גל תכשיטים (%{submissionId})">
+      <p class="netlify-honeypot" aria-hidden="true"><label>אין למלא שדה זה<input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <textarea name="order_items" id="order-items-field" hidden></textarea>
+      <div class="form-row">
+        <label>שם העסק<input name="business" required></label>
+        <label>שם איש קשר<input name="contact" required></label>
+      </div>
+      <div class="form-row">
+        <label>טלפון לחזרה<input name="phone" type="tel" required></label>
+        <label>עיר<input name="city" required></label>
+      </div>
+      <label>אימייל<input name="email" type="email" required></label>
+      <label>הערות להזמנה<textarea name="note" rows="3" placeholder="צבעים, מידות או בקשות מיוחדות"></textarea></label>
+      <p class="order-submit-status" id="order-submit-status" role="status" aria-live="polite" hidden></p>
+      <div class="order-submit-actions">
+        <button class="button button-dark" type="submit">שליחת הזמנה</button>
+        <button class="button order-whatsapp-button" type="button" data-action="whatsapp-order">שליחה גם בוואטסאפ</button>
+      </div>
+    </form>
+  </section>
+
+  <button class="floating-whatsapp" data-action="whatsapp-contact" aria-label="יצירת קשר עם גל תכשיטים ב־WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a12 12 0 0 0-10.4 18l-1.5 6 6.1-1.5A12 12 0 1 0 16 3Z"/><path d="M11.2 10.3c.4-.8.8-.8 1.2-.8h.4c.3 0 .6.1.8.6l1 2.3c.1.4.1.7-.1 1l-.8 1c-.2.2-.3.5-.1.8.8 1.6 2.1 2.9 3.7 3.7.3.2.6.1.8-.1l1-1.2c.3-.3.6-.3 1-.2l2.2 1c.4.2.7.4.7.7 0 .4-.2 2-1.2 2.8-1 .8-2.3 1.1-3.8.7-1.7-.5-3.9-1.4-6.4-3.6-2-1.8-3.4-4.1-3.8-5.7-.4-1.6.2-2.4.6-3Z"/></svg>
+    <span>WhatsApp</span>
+  </button>
+
+  <button class="sticky-order-button" data-action="open-cart" aria-label="פתיחת סל ההזמנה">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 13H7L6 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
+    <span>סל הזמנה</span>
+    <strong class="sticky-cart-count">0</strong>
+  </button>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="runtime-config.js?v=1"></script>
+  <script src="products-data.js?v=11"></script>
+  <script src="src/utils/stockUtils.js?v=1"></script>
+  <script src="src/utils/imageUtils.js?v=1"></script>
+  <script src="src/utils/validationUtils.js?v=1"></script>
+  <script src="src/data/storageService.js?v=1"></script>
+  <script src="src/data/supabaseClient.js?v=2"></script>
+  <script src="auth.js?v=3"></script>
+  <script src="src/data/productsService.js?v=2"></script>
+  <script src="src/data/ordersService.js?v=2"></script>
+  <script src="src/data/customersService.js?v=2"></script>
+  <script src="app-v2.js?v=28"></script>
+</body>
+</html>
